@@ -1,0 +1,5 @@
+{
+  "name": "AI Swarm Visualizer",
+  "description": "A visual simulation of Gensyn's decentralized AI training network, showing how thousands of nodes collaborate to train powerful AI models.",
+  "requestFramePermissions": []
+}
